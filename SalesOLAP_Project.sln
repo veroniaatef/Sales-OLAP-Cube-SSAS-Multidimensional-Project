@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# SQL Server Management Studio Version 22
+VisualStudioVersion = 18.1.11304.174 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "SalesOLAP_Project", "SalesOLAP_Project\SalesOLAP_Project.dwproj", "{8C8A973C-D842-00C2-C0B5-A0AA52BCAA50}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|Default = Default|Default
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C8A973C-D842-00C2-C0B5-A0AA52BCAA50}.Default|Default.ActiveCfg = Development
+		{8C8A973C-D842-00C2-C0B5-A0AA52BCAA50}.Development|Default.ActiveCfg = Development
+		{8C8A973C-D842-00C2-C0B5-A0AA52BCAA50}.Development|Default.Build.0 = Development
+		{8C8A973C-D842-00C2-C0B5-A0AA52BCAA50}.Development|Default.Deploy.0 = Development
+		{D703DEF6-CA43-43C6-943D-D5CDF787310F}.Default|Default.ActiveCfg = Default
+		{D703DEF6-CA43-43C6-943D-D5CDF787310F}.Development|Default.ActiveCfg = Default
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0CF1FEF8-7B66-4A42-8462-37805FE8D43E}
+	EndGlobalSection
+EndGlobal
